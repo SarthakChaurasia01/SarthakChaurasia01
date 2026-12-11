@@ -284,25 +284,6 @@ Explore my repositories for more experiments, machine learning implementations a
 
 </div>
 
----
-
-### 📈 Contribution Activity
-
-<div align="center">
-
-  <a href="https://github.com/SarthakChaurasia01">
-    <img
-      src="https://github.com/SarthakChaurasia01"
-      alt="Visit my GitHub profile"
-      width="100%"
-    />
-  </a>
-
-  <p>
-    <i>Check my GitHub profile for the live contribution calendar.</i>
-  </p>
-
-</div>
 
 ---
 
