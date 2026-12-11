@@ -1,123 +1,311 @@
+<!-- ================= HEADER ================= -->
+
+<div align="center">
+
 # Sarthak Chaurasia
 
-### Machine Learning | Data Engineering | Python Developer
+### AI/ML Engineer | Data Analytics | Data Engineering
 
-I build practical software solutions using Machine Learning, Deep Learning and Data-driven technologies. I'm interested in developing intelligent systems, working with data pipelines and turning ideas into useful applications.
-
-- 🎓 Computer Science & Engineering Student
-- 🧠 Interested in Machine Learning, Deep Learning and Data Engineering
-- 🛠️ Building practical AI-powered applications
-- 🌱 Currently strengthening my foundations in PyTorch, SQL and Data Engineering
-- 🎯 Focused on learning, building and contributing to real-world projects
-
----
-
-## Tech Stack
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Machine Learning & Data Science**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-
-**Backend & Development**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## Featured Projects
-
-### 01. SafeCircle
-An SOS and personal safety application designed to help users access emergency assistance.
-
-**Technologies:** React Native, Expo, Supabase
-
-### 02. Chest X-ray Classification
-A deep learning project exploring medical image classification using transfer learning.
-
-**Technologies:** Python, PyTorch, MobileNetV2
-
-### 03. Bulldozer Price Prediction
-A machine learning regression project to predict bulldozer sale prices using historical data.
-
-**Technologies:** Python, Pandas, Scikit-learn, Streamlit
-
-### 04. Dog Breed Classification
-An image classification project using deep learning and transfer learning to identify dog breeds.
-
-**Technologies:** Python, TensorFlow, Deep Learning
-
-### 05. PolicyGap AI
-An AI-powered application designed to help users explore government schemes and understand eligibility.
-
-**Technologies:** Python, FastAPI, Gemini API
-
-<!-- Add your actual repository URLs and live demo links to each project before publishing. -->
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SarthakChaurasia01&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarthakChaurasia01&layout=compact&hide_border=true&langs_count=6" height="165" alt="Most used languages" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Intelligent+Applications;Exploring+Machine+Learning;Learning+Data+Engineering;Turning+Data+Into+Insights" alt="Typing introduction" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SarthakChaurasia01&hide_border=true" alt="GitHub contribution streak" />
+<p>
+  <a href="https://github.com/SarthakChaurasia01">
+    <img src="https://komarev.com/ghpvc/?username=SarthakChaurasia01&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <a href="https://github.com/SarthakChaurasia01?tab=followers">
+    <img src="https://img.shields.io/github/followers/SarthakChaurasia01?style=flat-square&color=blue&label=FOLLOWERS" alt="Followers" />
+  </a>
+  <a href="https://github.com/SarthakChaurasia01?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20Repositories-Explore-blue?style=flat-square&logo=github" alt="Repositories" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SarthakChaurasia01&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+<p>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science and Engineering student interested in building intelligent applications and solving practical problems through technology.
+
+My interests lie at the intersection of **Machine Learning, Data Analytics and Data Engineering**.
+
+- 🎓 B.Tech in Computer Science & Engineering — RIT Roorkee
+- 🧠 Interested in Machine Learning, Deep Learning and Data-driven Systems
+- 📊 Exploring data processing, analytics and database technologies
+- ⚙️ Building practical applications using Python and modern development tools
+- 🌱 Continuously learning and improving through hands-on projects
+
+---
+
+## 🧠 Core Areas of Interest
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 Machine Learning
+
+- Supervised Learning
+- Regression & Classification
+- Model Evaluation
+- Feature Engineering
+- Deep Learning
+- Computer Vision
+
+</td>
+<td width="50%">
+
+### 📊 Data Engineering & Analytics
+
+- SQL & Database Management
+- Data Cleaning & Processing
+- Exploratory Data Analysis
+- Data Visualization
+- Data Pipelines Fundamentals
+- ETL Concepts
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🧬 Deep Learning
+
+- Neural Networks
+- PyTorch
+- TensorFlow
+- Transfer Learning
+- Image Classification
+
+</td>
+<td width="50%">
+
+### ⚡ Backend & Application Development
+
+- Python Backend Development
+- REST APIs
+- FastAPI
+- Streamlit
+- Flask
+- Application Integration
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,sql" alt="Programming languages" />
+</p>
+
+### Machine Learning & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="Machine learning technologies" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+### Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,firebase,supabase" alt="Backend and databases" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,jupyter" alt="Development tools" />
 </p>
 
 ---
 
-## Currently Exploring
+## 🎓 Academic Background
+
+**Bachelor of Technology — Computer Science & Engineering**
+
+Roorkee Institute of Technology, Roorkee
+
+- Focus: Computer Science and Engineering
+- Graduation: 2028
+- Areas of study: Data Structures, Algorithms, Database Management Systems, Computer Networks and Software Engineering.
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏗️ Bulldozer Price Prediction
+
+Machine Learning regression project to estimate used bulldozer sale prices using historical data.
+
+**Tech Stack**
+
+Python · Pandas · Scikit-learn · Streamlit
+
+<a href="https://github.com/SarthakChaurasia01/BullDozer-Price-Regression">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🩻 Chest X-ray Classification
+
+Deep learning-based medical image classification using MobileNetV2 transfer learning.
+
+**Tech Stack**
+
+Python · PyTorch · Deep Learning · Computer Vision
+
+<a href="https://github.com/SarthakChaurasia01/Chest-X-ray-Classification">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ❤️ Heart Disease Classification
+
+Machine Learning application for predicting heart disease using clinical datasets.
+
+**Tech Stack**
+
+Python · Pandas · Scikit-learn · KNN · Random Forest
+
+<a href="https://github.com/SarthakChaurasia01/Heat-Disease_Classification">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ SafeCircle
+
+Personal safety and emergency response application featuring SOS alerts, maps and volunteer assistance.
+
+**Tech Stack**
+
+React Native · Expo · TypeScript · Supabase
+
+<a href="https://github.com/SarthakChaurasia01/SafeCircle">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛸 UFO Sightings Analysis
+
+Exploratory analysis of UFO sightings data with an interactive Power BI dashboard.
+
+**Tech Stack**
+
+Python · Data Analytics · Power BI · Visualization
+
+<a href="https://github.com/SarthakChaurasia01/UFO_Sightings_Analysis">
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 More Projects
+
+Explore my repositories for more experiments, machine learning implementations and development work.
+
+<a href="https://github.com/SarthakChaurasia01?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SarthakChaurasia01&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarthakChaurasia01&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=SarthakChaurasia01&theme=transparent&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+### Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SarthakChaurasia01&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
 
 - Advanced Machine Learning and Deep Learning
 - PyTorch and model development
 - SQL and database optimization
 - Data Engineering fundamentals
-- Data pipelines and workflow automation
-- Building scalable AI applications
+- ETL and data pipeline concepts
+- Building scalable backend applications
 
 ---
 
-## Connect With Me
+## 🤝 Let's Connect
 
-<p align="left">
-  <a href="https://github.com/SarthakChaurasia01">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Add your LinkedIn and professional email links here. -->
-</p>
-
----
+I'm always interested in connecting with developers, learning from the community and collaborating on meaningful technology projects.
 
 <p align="center">
-  <i>Building. Learning. Improving. One commit at a time.</i>
+  <a href="https://github.com/SarthakChaurasia01">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
+
+---
+
+<div align="center">
+
+### "Learn continuously. Build consistently. Improve relentlessly."
+
+<sub>Designed and maintained by Sarthak Chaurasia</sub>
+
+</div>
