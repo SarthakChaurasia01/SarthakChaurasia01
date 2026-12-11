@@ -257,25 +257,50 @@ Explore my repositories for more experiments, machine learning implementations a
 
 ---
 
-## 📈 GitHub Analytics
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SarthakChaurasia01&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=SarthakChaurasia01&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true"
+    height="170"
+    alt="GitHub Statistics"
+  />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarthakChaurasia01&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SarthakChaurasia01&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    height="170"
+    alt="Top Languages"
+  />
 
-<br/>
+  <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=SarthakChaurasia01&theme=transparent&hide_border=true" alt="GitHub streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=SarthakChaurasia01&theme=transparent&hide_border=true"
+    width="70%"
+    alt="GitHub Contribution Streak"
+  />
 
 </div>
 
-### Contribution Activity
+---
+
+### 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SarthakChaurasia01&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+  <a href="https://github.com/SarthakChaurasia01">
+    <img
+      src="https://github.com/SarthakChaurasia01"
+      alt="Visit my GitHub profile"
+      width="100%"
+    />
+  </a>
+
+  <p>
+    <i>Check my GitHub profile for the live contribution calendar.</i>
+  </p>
 
 </div>
 
