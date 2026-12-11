@@ -232,13 +232,9 @@ Python · Data Analytics · Power BI
 
 Explore my repositories for more experiments, machine learning implementations and software development projects.
 
-\<a href="[https://github.com/SarthakChaurasia01?tab=repositories](https://github.com/SarthakChaurasia01?tab=repositories)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge\&logo=github)" alt="Explore repositories"/>
-\</a>
+\<a href="[https://github.com/SarthakChaurasia01?tab=repositories](https://github.com/SarthakChaurasia01?tab=repositories)"> \<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge\&logo=github)" alt="Explore repositories"/> \</a>
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -275,15 +271,7 @@ I'm always interested in connecting with developers, learning from the community
 
 \<div align="center">
 
-\<a href="[https://github.com/SarthakChaurasia01](https://github.com/SarthakChaurasia01)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/sarthak-chaurasia-256392324](https://www.linkedin.com/in/sarthak-chaurasia-256392324)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="mailto\:chaurasia.sarthak08\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
+\<a href="[https://github.com/SarthakChaurasia01](https://github.com/SarthakChaurasia01)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/sarthak-chaurasia-256392324](https://www.linkedin.com/in/sarthak-chaurasia-256392324)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:chaurasia.sarthak08\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
 \</div>
 
