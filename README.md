@@ -1,37 +1,45 @@
 <!-- ================= HEADER ================= -->
 
+<!-- ================ PROFILE HEADER ================ -->
+
 <div align="center">
 
-# Sarthak Chaurasia
+  <h1>Sarthak Chaurasia</h1>
 
-### AI/ML Engineer | Data Analytics | Data Engineering
+  <h3>AI/ML Engineer · Data Analytics · Data Engineering</h3>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Intelligent+Applications;Exploring+Machine+Learning;Learning+Data+Engineering;Turning+Data+Into+Insights" alt="Typing introduction" />
-</p>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Applications;Exploring+Machine+Learning+%26+Deep+Learning;Turning+Data+Into+Insights;Learning+to+Build+Scalable+Data+Systems"
+    alt="Typing SVG"
+  />
 
-<p>
-  <a href="https://github.com/SarthakChaurasia01">
-    <img src="https://komarev.com/ghpvc/?username=SarthakChaurasia01&style=flat-square&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
-  <a href="https://github.com/SarthakChaurasia01?tab=followers">
-    <img src="https://img.shields.io/github/followers/SarthakChaurasia01?style=flat-square&color=blue&label=FOLLOWERS" alt="Followers" />
-  </a>
-  <a href="https://github.com/SarthakChaurasia01?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repositories-Explore-blue?style=flat-square&logo=github" alt="Repositories" />
-  </a>
-</p>
+  <br/>
 
-<p>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+  <p>
+    <a href="https://github.com/SarthakChaurasia01">
+      <img src="https://komarev.com/ghpvc/?username=SarthakChaurasia01&style=for-the-badge&color=64748b&label=PROFILE+VIEWS" />
+    </a>
+    <a href="https://github.com/SarthakChaurasia01?tab=followers">
+      <img src="https://img.shields.io/github/followers/SarthakChaurasia01?style=for-the-badge&color=0ea5e9&label=FOLLOWERS&logo=github" />
+    </a>
+    <a href="https://github.com/SarthakChaurasia01?tab=repositories">
+      <img src="https://img.shields.io/badge/Repositories-Explore-334155?style=for-the-badge&logo=github" />
+    </a>
+  </p>
+
+  <p>
+    <a href="YOUR_LINKEDIN_URL">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    </a>
+    <a href="mailto:YOUR_EMAIL@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+  </p>
 
 </div>
+
+---
+
 
 ---
 
