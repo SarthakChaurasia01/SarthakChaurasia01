@@ -45,7 +45,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student interested in building intelligent applications and solving practical problems through technology.
+I am a Computer Science and Engineering student interested in building intelligent applications and solving practical problems through technology.
 
 My interests lie at the intersection of **Machine Learning, Data Analytics and Data Engineering**.
 
